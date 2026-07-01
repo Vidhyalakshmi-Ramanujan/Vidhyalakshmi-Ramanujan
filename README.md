@@ -47,13 +47,6 @@ In recognition of my contributions during my first year at Resileo Labs (**2024�
 * Contributed to internal tools, workflows, and system improvements
 * Received the **Young Turk Award (2024–2025)** for strong performance and impact
 
-### **Intern** — Resileo Labs
-
-**Jan 2024 – Apr 2024** | Remote
-
-* Supported development tasks related to backend systems and database operations
-* Gained hands-on experience with PostgreSQL, Node.js, and software development workflows
-
 ### **Intern** — Indian Institute of Information Technology Design & Manufacturing Kancheepuram
 
 **Jul 2023 – Aug 2023** | Remote
