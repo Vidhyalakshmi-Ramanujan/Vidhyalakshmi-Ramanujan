@@ -2,7 +2,7 @@
 
 ## About Me
 
-I’m a **Software Engineer** with 1+ year of experience building scalable web applications using **Angular, Node.js, PostgreSQL**, and related technologies.
+I’m a **Software Engineer** with amost 2 year' of experience building scalable web applications using **Angular, Node.js, PostgreSQL**, and related technologies.
 Currently, I work at **Resileo Labs**, where I contribute to:
 
 * **Microservices-based architectures**
