@@ -1,91 +1,140 @@
 # Hi, I'm Vidhyalakshmi Ramanujan 👋
 
-## About Me
+### Software Engineer | Data Analytics Enthusiast
 
-I’m a **Software Engineer** with amost 2 year' of experience building scalable web applications using **Angular, Node.js, PostgreSQL**, and related technologies.
-Currently, I work at **Resileo Labs**, where I contribute to:
+I'm a Software Engineer with nearly 2 years of professional experience building web applications and backend services. Alongside software development, I'm developing my skills in **SQL, Python, Excel, data analysis, and business insights**.
 
-* **Microservices-based architectures**
-* **Document generation workflows**
-* **Backend and frontend feature development**
-* **System performance optimization and scalability improvements**
+I enjoy working with datasets, cleaning and transforming data, writing SQL queries, and exploring insights that support data-driven decisions.
 
-I’m passionate about writing **clean, maintainable code** and continuously improving system efficiency, reliability, and developer productivity.
-
-In recognition of my contributions during my first year at Resileo Labs (**2024–2025**), I was honored with the **Young Turk Award**, along with a cash prize, for outstanding performance and impact.
+- 💼 Software Engineer at Resileo Labs LLP
+- 📊 Interested in Data Analytics, SQL, Excel, dashboards, and business intelligence
+- 🐍 Learning Python, Pandas, NumPy, and exploratory data analysis
+- 🗄️ Working with PostgreSQL and cloud databases
+- 🌱 Continuously learning and building practical projects
 
 ---
 
-## Tech Stack
+## 🛠️ Technical Skills
 
-* **Frontend:** Angular, TypeScript, JavaScript, HTML, CSS
-* **Backend:** Node.js, Express.js
-* **Database:** PostgreSQL
-* **API & Documentation:** Swagger API
-* **Programming:** Python, JavaScript, TypeScript
-* **Concepts & Practices:** REST APIs, Microservices, Document Generation, Scalable Web Applications
+**Programming Languages**
+- JavaScript, TypeScript, SQL, Python
 
----
+**Data Analytics**
+- Excel, Google Sheets
+- Pivot Tables, VLOOKUP, data cleaning, data validation
+- Pandas, NumPy, exploratory data analysis
+- Tableau — learning
 
-## Experience
+**Databases**
+- PostgreSQL
+- Elasticsearch — basic knowledge
+- Supabase
 
-### **Software Engineer** — Resileo Labs
+**Web Development**
+- Angular, Node.js, Express.js, React
+- HTML, CSS, jQuery
+- REST APIs, microservices
 
-**Aug 2025 – Present** | Remote
-
-* Working on scalable web applications and backend systems
-* Contributing to microservices-based architecture and feature development
-* Improving document generation workflows and optimizing performance
-* Collaborating across teams to deliver maintainable and efficient solutions
-
-### **Software Engineer Trainee** — Resileo Labs
-
-**Aug 2024 – Aug 2025** | Remote
-
-* Built and enhanced application features using Angular, Node.js, and PostgreSQL
-* Worked on real-world product development and backend integrations
-* Contributed to internal tools, workflows, and system improvements
-* Received the **Young Turk Award (2024–2025)** for strong performance and impact
-
-### **Intern** — Indian Institute of Information Technology Design & Manufacturing Kancheepuram
-
-**Jul 2023 – Aug 2023** | Remote
-
-* Worked on projects involving **Python**
-* Strengthened problem-solving and programming fundamentals through practical implementation
+**Tools & Platforms**
+- Git, GitHub, Swagger/OpenAPI
+- Google Colab
+- Cursor, ChatGPT, Claude, Gemini
 
 ---
 
-## Highlights
+## 💼 Professional Experience
 
-* 🏆 **Young Turk Award (2024–2025)** at Resileo Labs
-* 💻 1+ year of experience in full-stack development
-* 🚀 Experience with **Angular, Node.js, PostgreSQL, Swagger API, and Python**
-* ⚙️ Interested in scalable systems, performance optimization, and maintainable software design
+### Software Engineer — Resileo Labs LLP
+*August 2024 – Present*
 
----
+- Develop and maintain web applications using Angular, Node.js, Express.js, and PostgreSQL.
+- Work with relational databases to retrieve, validate, and process application data.
+- Develop backend APIs and integrate them with frontend applications.
+- Contributed to document-generation workflows involving HTML templates, PDF generation, and AWS S3.
+- Improved a generated-documents API's response time from approximately 60 seconds to under 10 seconds.
+- Worked with Elasticsearch for document retrieval and search-related functionality.
+- Prepared and analysed fee reports using Excel, including Pivot Tables, VLOOKUP, filtering, and basic data cleaning.
+- Contributed to UI enhancements, bug fixes, and API documentation using Swagger/OpenAPI.
 
-## What I’m Interested In
+### Internship — IIITDM Kancheepuram
+*July 2022 – August 2022*
 
-* Full-stack web development
-* Backend engineering and API design
-* Microservices architecture
-* System performance optimization
-* Building scalable and maintainable software products
-
----
-
-## Connect With Me
-
-* **LinkedIn:** [https://www.linkedin.com/in/vidhyalakshmi-ramanujan/]
-* **GitHub:** [https://github.com/Vidhyalakshmi-Ramanujan/]
+- Explored computational thinking and classical computational problems.
 
 ---
 
-## Fun Fact
+## 📊 Projects
+
+### 1. Customer Behaviour Analysis
+
+**Tools:** Python, Pandas, NumPy, SQL, PostgreSQL, Supabase, Google Colab
+
+Analysed customer shopping behaviour using Python and SQL to prepare data for analysis and explore purchasing patterns.
+
+**Key Work**
+- Analysed a dataset containing 3,900 customer records.
+- Cleaned column names and standardised data formats.
+- Handled missing review ratings using median values within product categories.
+- Created age groups using quantile-based categorisation.
+- Converted purchase-frequency categories into numerical day intervals.
+- Checked for duplicate records and inspected data types.
+- Loaded the cleaned dataset into Supabase PostgreSQL.
+- Wrote SQL queries to analyse customer segments, purchasing patterns, product ratings, discounts, subscription behaviour, and revenue across age groups.
+
+🔗 **Repository:** [Customer Behaviour Analysis](https://github.com/Vidhyalakshmi-Ramanujan)
+
+### 2. Template-Based PDF & Document Generation
+
+**Tools:** Node.js, Express.js, PostgreSQL, HTML, AWS S3
+
+- Contributed to a document-generation workflow using structured HTML templates.
+- Worked on backend services for document processing and PDF generation.
+- Improved API performance for retrieving generated documents.
+
+### 3. Data-Driven Exploration of Young Talent in India
+
+**Tools:** Python, Data Analysis
+
+- Completed an academic project exploring data related to young talent in India.
+- Used data analysis and linear regression as part of the project.
+
+---
+
+## 🎓 Education
+
+**B.Tech — Information Technology**  
+Meenakshi Sundararajan Engineering College  
+2020 – 2024 | CGPA: 8.85/10
+
+---
+
+## 🏆 Achievements & Certifications
+
+- 🏆 **Young Turk Award — 2025**, for development and performance contributions.
+- 📜 **AI Fluency: Framework & Foundations — Anthropic Academy**  
+  [View Certificate](https://verify.skilljar.com/c/hfgrycfmqf6j)
+- ⭐ **HackerRank SQL** — 5-Star Problem Solving
+- ✅ Completed SQL Intermediate certification.
+
+---
+
+## 📈 Current Learning Goals
+
+- Strengthening SQL for data analysis and interview problem-solving.
+- Practising Python, Pandas, and NumPy on real-world datasets.
+- Improving data visualisation and dashboard-building skills.
+- Developing practical projects that connect data analysis with business insights.
+
+---
+
+## 🤝 Connect With Me
+
+- 💼 **LinkedIn:** [Vidhyalakshmi Ramanujan](https://www.linkedin.com/in/vidhyalakshmi-ramanujan/)
+- 🐙 **GitHub:** [Vidhyalakshmi-Ramanujan](https://github.com/Vidhyalakshmi-Ramanujan/)
+
+---
+
+## 💡 Fun Fact
 
 I enjoy solving engineering problems, improving workflows, and learning better ways to design efficient systems.
 
-
-## Certifications
-* **Anthropic Ai fluency** [https://verify.skilljar.com/c/hfgrycfmqf6j]
